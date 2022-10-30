@@ -3,7 +3,7 @@
 - Import the [dependencies](https://github.com/Frosty704/Billboard/releases/)
 - Import the [latest package](https://github.com/Frosty704/Billboard/releases/)
 
-- KAT Install
+- # KAT Install
  
 ![image](https://user-images.githubusercontent.com/36753686/198885787-f5699676-9de7-457e-a959-83d28b2d2486.png)
 
