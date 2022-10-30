@@ -97,8 +97,6 @@ Drag in your avatars right hand/right wrist bone. In my case it was in Hips > Sp
 
 ![image](https://user-images.githubusercontent.com/36753686/198887273-3496512b-c2e9-455f-a513-06cf6e354890.png)
 
-![image](https://user-images.githubusercontent.com/36753686/198887296-db480199-c4ec-4507-b9e0-df2636535800.png)
-
 ![image](https://user-images.githubusercontent.com/36753686/198887305-b1ae37f8-0e2c-471d-b945-181183e292e6.png)
 
 - Navigate to R_wrist_KAT_Text_AttachmentPoint
@@ -109,7 +107,7 @@ Drag in your avatars right hand/right wrist bone. In my case it was in Hips > Sp
 
 ![image](https://user-images.githubusercontent.com/36753686/198887296-db480199-c4ec-4507-b9e0-df2636535800.png)
 
-- ## Navigate to Frosty Billboard v3 > Resources > World Constraint. Drag Reset Target to your avatars root and unpack it
+- Navigate to Frosty Billboard v3 > Resources > World Constraint. Drag Reset Target to your avatars root and unpack it
 - Select Container (under world constraint) and drag Reset Target into sources
 
 ![image](https://user-images.githubusercontent.com/36753686/198887481-42e9bb3e-4761-4880-b2e0-a856e9a2e38c.png)
