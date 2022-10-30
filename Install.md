@@ -15,7 +15,9 @@
 
 ![image](https://user-images.githubusercontent.com/36753686/198886026-1cee3c04-19e6-4d52-97cb-546a71551314.png)
 
-- # Open up VRLab's Avatar 3 Manager, we will be installing the billboards FX & Parameters
+- # FX Install
+
+- Open up VRLab's Avatar 3 Manager, we will be installing the billboards FX & Parameters
 
 ![image](https://user-images.githubusercontent.com/36753686/198886058-91611556-1838-4bd4-81b8-346451e2fa43.png)
 
