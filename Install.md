@@ -114,4 +114,15 @@ Drag in your avatars right hand/right wrist bone. In my case it was in Hips > Sp
 
 ![image](https://user-images.githubusercontent.com/36753686/198887481-42e9bb3e-4761-4880-b2e0-a856e9a2e38c.png)
 
+- ## If you want the hip activation and hide behind back feature follow these steps
+- ### Navigate to Frosty Billboard v3
+- ### Drag in Back Hide to your avatars Spine bone. Unpack the prefab & resize the contact receiver if you'd like
 
+![image](https://user-images.githubusercontent.com/36753686/198887572-a5f314f8-43ce-4bbc-9ccc-acfd8846e3a9.png)
+
+
+- ### Drag in Hip Grab to your avatars Right leg or Hip bone. Unpack the prefab & resize the contact receiver if you'd like
+
+![image](https://user-images.githubusercontent.com/36753686/198887649-039df735-231d-4494-91b4-51c05cc98789.png)
+
+- # You are done! Test it with Lyuma's emulator to make sure it works
