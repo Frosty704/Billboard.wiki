@@ -3,7 +3,7 @@
 - Import the [dependencies](https://github.com/Frosty704/Billboard/releases/)
 - Import the [latest package](https://github.com/Frosty704/Billboard/releases/)
 
-- ## Go to tools at the top of your Unity, and open the KAT Installer
+- # Go to tools at the top of your Unity, and open the KAT Installer
  
 ![image](https://user-images.githubusercontent.com/36753686/198885787-f5699676-9de7-457e-a959-83d28b2d2486.png)
 
@@ -15,7 +15,7 @@
 
 ![image](https://user-images.githubusercontent.com/36753686/198886026-1cee3c04-19e6-4d52-97cb-546a71551314.png)
 
-- ## Open up VRLab's Avatar 3 Manager, we will be installing the billboards FX & Parameters
+- # Open up VRLab's Avatar 3 Manager, we will be installing the billboards FX & Parameters
 
 ![image](https://user-images.githubusercontent.com/36753686/198886058-91611556-1838-4bd4-81b8-346451e2fa43.png)
 
@@ -38,7 +38,7 @@ Merge on current if you want to merge the FX Controller without making a backup.
 
 ![image](https://user-images.githubusercontent.com/36753686/198886224-d5ec321d-d560-4531-b3a4-33dd3e082184.png)
 
-- ## Parameter Install
+- # Parameter Install
 
 In Avatar 3 Manager, open the parameters tab
 
@@ -50,7 +50,7 @@ Drag in the Billboard parameters found at Frosty billboard v3 > Menu & FX
 
 Copy Parameters
 
-- ## Menu Install
+- # Menu Install
 
 - Open your avatars Menu
 - Add a new control, name it Billboard Controls, set the Type to Sub Menu
@@ -65,7 +65,7 @@ Copy Parameters
 
 ![image](https://user-images.githubusercontent.com/36753686/198886702-ef85dc82-4147-4ee6-b416-d2c44edbd724.png)
 
-- ## Prefab Install
+- # Prefab Install
 
 - Drag the prefab in Frosty billboard v3 to your avatar root
 
@@ -93,7 +93,7 @@ Drag in your avatars right hand/right wrist bone. In my case it was in Hips > Sp
 
 ![image](https://user-images.githubusercontent.com/36753686/198887222-d16e9a0c-567b-4ac1-998b-43866adb67c0.png)
 
-- ### Navigate to KillFrenzyAvatarText > Constraint. In the inspector, set the parent constraint sources of KAT_Text_AttachmentPoint to 0 and R_wrist_Kat_Text_AttachmentPoint to 1
+- Navigate to KillFrenzyAvatarText > Constraint. In the inspector, set the parent constraint sources of KAT_Text_AttachmentPoint to 0 and R_wrist_Kat_Text_AttachmentPoint to 1
 
 ![image](https://user-images.githubusercontent.com/36753686/198887273-3496512b-c2e9-455f-a513-06cf6e354890.png)
 
@@ -114,7 +114,7 @@ Drag in your avatars right hand/right wrist bone. In my case it was in Hips > Sp
 
 ![image](https://user-images.githubusercontent.com/36753686/198887481-42e9bb3e-4761-4880-b2e0-a856e9a2e38c.png)
 
-- ## If you want the hip activation and hide behind back feature follow these steps
+- # If you want the hip activation and hide behind back feature follow these steps
 - Navigate to Frosty Billboard v3
 - Drag in Back Hide to your avatars Spine bone. Unpack the prefab & resize the contact receiver if you'd like
 
