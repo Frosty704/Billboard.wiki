@@ -1,6 +1,6 @@
 # Installation Guide
 
-- Import the [dependencies](https://github.com/Frosty704/Billboard/releases/)
+- Import the [dependencies](https://github.com/Frosty704/Billboard#requirements)
 - Import the [latest package](https://github.com/Frosty704/Billboard/releases/)
 
 - # KAT Install
