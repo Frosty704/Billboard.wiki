@@ -69,6 +69,8 @@
 
 - # Prefab Install
 
+If using with [ThatFatKidsMom Avatar Scaler](https://thatfatkidsmom.gumroad.com/l/dbezuo), refer to this- https://github.com/Frosty704/Billboard/wiki/Extra-Information#usage-with-thatfatkidsmom-avatar-scaler
+
 1. Drag the prefab in Frosty billboard v3 to your avatar root
 
 ![image](https://user-images.githubusercontent.com/36753686/198886804-da2e8de9-123b-4b99-9abc-80413edba8c0.png)
