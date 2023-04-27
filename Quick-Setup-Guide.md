@@ -1,6 +1,6 @@
 # PLACEHOLDER
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-3.1.2-brightgreen)](https://github.com/Frosty704/Billboard/releases/download/v3.1.2/Frosty.Billboard.v3.1.2.unitypackage)
+[![Download](https://img.shields.io/badge/DOWNLOAD-Billboard_3.1.2-brightgreen)](https://github.com/Frosty704/Billboard/releases/download/v3.1.2/Frosty.Billboard.v3.1.2.unitypackage)
 
 [![Download KAT](https://img.shields.io/badge/DOWNLOAD-KillFrenzyAvatarText-brightgreen)](https://github.com/killfrenzy96/KillFrenzyAvatarText/releases/download/1.3.2/KAT_UnityPackage_v1.3.2.unitypackage)
 
