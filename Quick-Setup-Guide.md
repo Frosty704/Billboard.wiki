@@ -1,10 +1,10 @@
 # PLACEHOLDER
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-Billboard_3.1.2-brightgreen)](https://github.com/Frosty704/Billboard/releases/download/v3.1.2/Frosty.Billboard.v3.1.2.unitypackage)
+[![Download](https://img.shields.io/badge/DOWNLOAD-Billboard_3.1.2-brightgreen)](https://github.com/Frosty704/Billboard/releases/download/main-v4/Frosty.Billboard.V4_Release3.unitypackage)
 
 [![Download KAT](https://img.shields.io/badge/DOWNLOAD-KillFrenzyAvatarText-brightgreen)](https://github.com/killfrenzy96/KillFrenzyAvatarText/releases/download/1.3.2/KAT_UnityPackage_v1.3.2.unitypackage)
 
-[![Tutorial](https://img.shields.io/badge/-Installation%20Tutorial%20Video-blue)](https://www.youtube.com/watch?v=c032JMb9ef0) 
+[![Tutorial](https://img.shields.io/badge/-Installation%20Tutorial%20Video-blue)](https://www.youtube.com/watch?v=ydBXFQ7-eQU) 
 
 # Speech Parsers
 - [TTS-Voice-Wizard](https://github.com/VRCWizard/TTS-Voice-Wizard)
