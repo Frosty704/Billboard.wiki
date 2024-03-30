@@ -1,3 +1,5 @@
+# https://ttsvoicewizard.com/docs/getting-started/TextInVRChat#osc-debug-shows-parameters-solution-to-most-cases
+
 # Text flickering in/out and being unable to fill the box
 
 [Write defaults](https://notes.sleightly.dev/write-defaults/) are 99% of the time the issue, you will have to turn them all **OFF**. If your avatar has issues after this, look into creating a reset layer.
