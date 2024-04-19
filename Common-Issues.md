@@ -23,6 +23,13 @@ please make sure your parameter sync count in the settings **matches up** to wha
 
 ![image](https://github.com/Frosty704/Billboard/assets/36753686/2c2f3da5-e5b2-4041-a450-4e4f4676fb1d)
 
+# Text growing with distance / misalligned
+
+Turn this OFF in the text material
+
+![image](https://github.com/Frosty704/Billboard/assets/36753686/e9be80f6-01d2-4c84-8fa5-4d80f0b82d5d)
+
+
 # (TextboxSTT) Text spaced out 
 
 TextboxSTT should auto detect the sync count by listening to 9001, if you have an OSC program already listening (max 1) that can be it and you will require an OSC router.
